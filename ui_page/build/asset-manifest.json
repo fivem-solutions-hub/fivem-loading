@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "./static/css/main.8c8448e0.css",
+    "main.js": "./static/js/main.bbd4be92.js",
+    "static/media/audio.mp3": "./static/media/audio.8599691a0225c2295da4.mp3",
+    "static/media/bg-10.webp": "./static/media/bg-10.63e532a5dbaf088ccaab.webp",
+    "static/media/bg-04.webp": "./static/media/bg-04.c662212af1e1a75e5699.webp",
+    "static/media/bg-08.webp": "./static/media/bg-08.9fde46b9c496d73ffb09.webp",
+    "static/media/bg-01.webp": "./static/media/bg-01.655f23137e20ead5ece2.webp",
+    "static/media/bg-06.webp": "./static/media/bg-06.3d7c6e3b4de5bd7c1983.webp",
+    "static/media/bg-02.webp": "./static/media/bg-02.e57c1569fa4ff619612c.webp",
+    "static/media/bg-09.webp": "./static/media/bg-09.182940650e156e5a318a.webp",
+    "static/media/Roboto-Black.ttf": "./static/media/Roboto-Black.b1cacdcefbeb5ff74e75.ttf",
+    "static/media/Roboto-ExtraBold.ttf": "./static/media/Roboto-ExtraBold.52c0fd430aaca71c6c4b.ttf",
+    "static/media/Roboto-Bold.ttf": "./static/media/Roboto-Bold.cb02a42f24299e95adb5.ttf",
+    "static/media/Roboto-Medium.ttf": "./static/media/Roboto-Medium.116fcd4fd987818c5d98.ttf",
+    "static/media/Roboto-Light.ttf": "./static/media/Roboto-Light.8f977c8591803dd0978f.ttf",
+    "static/media/Roboto-ExtraLight.ttf": "./static/media/Roboto-ExtraLight.58345135598c1c7281f0.ttf",
+    "static/media/Roboto-Regular.ttf": "./static/media/Roboto-Regular.5dd918926d41224c8142.ttf",
+    "static/media/bg-07.webp": "./static/media/bg-07.f5ec8c858f915c36ab8b.webp",
+    "static/media/bg-03.webp": "./static/media/bg-03.a95f35359d85e9f5f17d.webp",
+    "static/media/bg-05.webp": "./static/media/bg-05.7dad191d8ba80a7517f9.webp",
+    "static/media/logo-core.webp": "./static/media/logo-core.f69bfde4ec8c843e1c3b.webp",
+    "index.html": "./index.html",
+    "main.8c8448e0.css.map": "./static/css/main.8c8448e0.css.map",
+    "main.bbd4be92.js.map": "./static/js/main.bbd4be92.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8c8448e0.css",
+    "static/js/main.bbd4be92.js"
+  ]
+}

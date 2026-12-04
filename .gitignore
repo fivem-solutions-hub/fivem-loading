@@ -1,0 +1,20 @@
+# مخلفات لا تُرفع
+node_modules/
+*.log
+*.tmp
+*.bak
+
+# ملفات النظام
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# أسرار / إعدادات محلية
+.env
+.env.*
+
+# محررات
+.vscode/
+.idea/
+
+# ملاحظة: لا تُضِف ui_page/build هنا — الواجهة المبنية مطلوبة ويعمل بها السكربت.
